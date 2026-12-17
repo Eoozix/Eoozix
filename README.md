@@ -11,7 +11,7 @@ Je cherche une **alternance pour le cycle ingénieur de l'ISEN Brest (FISA)**, �
 | [Alljord](https://alljord.com) | Site communautaire de critiques de films, séries et jeux vidéo, en version alpha | Next.js, React, TypeScript, Tailwind CSS, Supabase (PostgreSQL), Vercel |
 | Bots Discord Car League | Sept bots pour le serveur Discord d'un jeu Roblox : modération, tickets, niveaux, liaison de compte Roblox | Python, discord.py, hébergement Azure |
 | Car League | Jeu Roblox de football en voiture | Luau, Roblox Studio |
-| Nemo | Projet du bac STI2D : supervision d'une passerelle levante (capteurs, journal, page d'administration) | Arduino, Python, Flask, SQLite |
+| [Nemo](https://github.com/Eoozix/nemo) | Projet du bac STI2D : supervision d'une passerelle levante (capteurs, journal, page d'administration) | Arduino, Python, Flask, SQLite |
 | Jimmy's Chat | Messagerie instantanée en réseau local, projet d'équipe de BTS | Python (sockets), HTML, CSS, Proxmox |
 
 #### Compétences
